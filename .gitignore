@@ -1,0 +1,10 @@
+/phpV3/temp/*
+!/phpV3/temp/.htaccess
+/config/*
+!/config/pdo.php
+!/config/conexion.ejemplo.php
+.env
+.env.*
+*.ini
+*.pem
+*.key

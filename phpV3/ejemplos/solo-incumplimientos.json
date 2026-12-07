@@ -1,0 +1,59 @@
+{
+  "Version": 3,
+  "EmpRut": 1,
+  "PlantaL": 1,
+  "RegionId": 4,
+  "LocalId": 0,
+  "Mes": 12,
+  "Anio": 2026,
+  "Frecuencia": 0,
+  "Incumplimiento": 1,
+  "TotalLocales": 1,
+  "PorcentajeCumplimiento": 50,
+  "Locales": [
+    {
+      "LocalId": 1,
+      "LocalNombre": "Local de ejemplo 1",
+      "RegionId": 4,
+      "ComunaCodId": 0,
+      "Cumplidos": 5,
+      "Aplicables": 10,
+      "NoAplica": 0,
+      "TotalIncumplimientos": 5,
+      "TieneIncumplimiento": true,
+      "RequisitosIncumplidos": [
+        {
+          "Codigo": "R1",
+          "Descripcion": "Verificación de ejemplo 1",
+          "Frecuencia": "Mensual/Semestral",
+          "Estado": "P"
+        },
+        {
+          "Codigo": "R2",
+          "Descripcion": "Verificación de ejemplo 2",
+          "Frecuencia": "Trimestral",
+          "Estado": "C"
+        },
+        {
+          "Codigo": "R3",
+          "Descripcion": "Verificación de ejemplo 3",
+          "Frecuencia": "Trimestral",
+          "Estado": "NC"
+        },
+        {
+          "Codigo": "R4",
+          "Descripcion": "Verificación de ejemplo 4",
+          "Frecuencia": "Anual",
+          "Estado": "P"
+        },
+        {
+          "Codigo": "R5",
+          "Descripcion": "Verificación de ejemplo 5",
+          "Frecuencia": "Cada vez",
+          "Estado": "NC"
+        }
+      ],
+      "Porcentaje": 50
+    }
+  ]
+}

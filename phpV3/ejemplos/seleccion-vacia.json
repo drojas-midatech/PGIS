@@ -1,0 +1,14 @@
+{
+  "Version": 3,
+  "EmpRut": 1,
+  "PlantaL": 1,
+  "RegionId": 4,
+  "LocalId": 99,
+  "Mes": 12,
+  "Anio": 2026,
+  "Frecuencia": 0,
+  "Incumplimiento": 0,
+  "TotalLocales": 0,
+  "PorcentajeCumplimiento": null,
+  "Locales": []
+}

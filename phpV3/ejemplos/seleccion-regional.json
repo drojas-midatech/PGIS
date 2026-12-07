@@ -1,0 +1,85 @@
+{
+  "Version": 3,
+  "EmpRut": 1,
+  "PlantaL": 1,
+  "RegionId": 4,
+  "LocalId": 0,
+  "Mes": 12,
+  "Anio": 2026,
+  "Frecuencia": 0,
+  "Incumplimiento": 0,
+  "TotalLocales": 3,
+  "PorcentajeCumplimiento": 75,
+  "Locales": [
+    {
+      "LocalId": 1,
+      "LocalNombre": "Local de ejemplo 1",
+      "RegionId": 4,
+      "ComunaCodId": 0,
+      "Cumplidos": 5,
+      "Aplicables": 10,
+      "NoAplica": 0,
+      "TotalIncumplimientos": 5,
+      "TieneIncumplimiento": true,
+      "RequisitosIncumplidos": [
+        {
+          "Codigo": "R1",
+          "Descripcion": "Verificación de ejemplo 1",
+          "Frecuencia": "Mensual/Semestral",
+          "Estado": "P"
+        },
+        {
+          "Codigo": "R2",
+          "Descripcion": "Verificación de ejemplo 2",
+          "Frecuencia": "Trimestral",
+          "Estado": "C"
+        },
+        {
+          "Codigo": "R3",
+          "Descripcion": "Verificación de ejemplo 3",
+          "Frecuencia": "Trimestral",
+          "Estado": "NC"
+        },
+        {
+          "Codigo": "R4",
+          "Descripcion": "Verificación de ejemplo 4",
+          "Frecuencia": "Anual",
+          "Estado": "P"
+        },
+        {
+          "Codigo": "R5",
+          "Descripcion": "Verificación de ejemplo 5",
+          "Frecuencia": "Cada vez",
+          "Estado": "NC"
+        }
+      ],
+      "Porcentaje": 50
+    },
+    {
+      "LocalId": 2,
+      "LocalNombre": "Local de ejemplo 2",
+      "RegionId": 4,
+      "ComunaCodId": 0,
+      "Cumplidos": 1,
+      "Aplicables": 1,
+      "NoAplica": 0,
+      "TotalIncumplimientos": 0,
+      "TieneIncumplimiento": false,
+      "RequisitosIncumplidos": [],
+      "Porcentaje": 100
+    },
+    {
+      "LocalId": 3,
+      "LocalNombre": "Local de ejemplo 3",
+      "RegionId": 4,
+      "ComunaCodId": 0,
+      "Cumplidos": 0,
+      "Aplicables": 0,
+      "NoAplica": 1,
+      "TotalIncumplimientos": 0,
+      "TieneIncumplimiento": false,
+      "RequisitosIncumplidos": [],
+      "Porcentaje": null
+    }
+  ]
+}

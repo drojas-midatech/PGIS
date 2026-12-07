@@ -1,0 +1,16 @@
+Event 'Ver en mapa'
+    If &ResultadoMapa.IsEmpty()
+        Msg('Actualiza la matriz antes de abrir el mapa.')
+    Else
+        &MapaGuid = Guid.NewGuid()
+        &Clave = Lower(&MapaGuid.ToString())
+        &Archivo.Source = '/srv/mapa/phpV3/temp/' + &Clave + '.json'
+        &Archivo.WriteAllText(&ResultadoMapa)
+        If &Archivo.ErrCode = 0
+            EmbMapaCCU.Source = '/mapa/phpV3/mapa.php?clave=' + &Clave
+            EmbMapaCCU.Visible = True
+        Else
+            Msg('No se pudo escribir el JSON de la selección.')
+        EndIf
+    EndIf
+EndEvent

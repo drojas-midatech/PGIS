@@ -1,0 +1,28 @@
+{
+  "Version": 3,
+  "EmpRut": 1,
+  "PlantaL": 1,
+  "RegionId": 4,
+  "LocalId": 1,
+  "Mes": 12,
+  "Anio": 2026,
+  "Frecuencia": 0,
+  "Incumplimiento": 0,
+  "TotalLocales": 1,
+  "PorcentajeCumplimiento": null,
+  "Locales": [
+    {
+      "LocalId": 1,
+      "LocalNombre": "Local de ejemplo 1",
+      "RegionId": 4,
+      "ComunaCodId": 0,
+      "Cumplidos": 0,
+      "Aplicables": 0,
+      "NoAplica": 1,
+      "TotalIncumplimientos": 0,
+      "TieneIncumplimiento": false,
+      "RequisitosIncumplidos": [],
+      "Porcentaje": null
+    }
+  ]
+}

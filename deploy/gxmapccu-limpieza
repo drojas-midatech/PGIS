@@ -1,0 +1,1 @@
+*/10 * * * * root /usr/bin/find /srv/mapa/phpV3/temp -maxdepth 1 -regextype posix-extended -type f -regex '.*/[0-9A-Fa-f]{8}(-[0-9A-Fa-f]{4}){3}-[0-9A-Fa-f]{12}\.json' -mmin +15 -delete
